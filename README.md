@@ -12,7 +12,7 @@
 
 ## Hey, I'm Lazi 🦦
 
-I'm a **product-focused software developer** and Computer Science student based in Windhoek, Namibia. I currently work as a **Software Development Intern at Edge Technology Solutions**, where I turn operational needs and ambiguous ideas into structured requirements, thoughtful interfaces, and human-reviewed software.
+I'm a **product-focused software developer** and Computer Science student based in Windhoek, Namibia. I currently work as a **Applied AI Engineer (internship) at Edge Technology Solutions**, where I turn operational needs and ambiguous ideas into structured requirements, thoughtful interfaces, and human-reviewed software.
 
 My work spans requirements analysis, product and UI design, frontend development, QA, deployment, and delivery management. I create product direction, user flows, interface decisions and acceptance criteria; AI can assist with implementation, while I remain responsible for scope, design quality, verification and final acceptance.
 
@@ -49,6 +49,11 @@ For the wider portfolio, start at [**heislazi.com**](https://heislazi.com).
 | [**CNTKNW**](https://github.com/HeisLazi/cntknw) | A local-first PDF study workspace with page-linked notes, highlights, and reading-position resume. | Open source, in active development. [cntknw.com](https://cntknw.com) is the project landing page; the workspace runs from the repo. |
 | [**InstaClip**](https://github.com/HeisLazi/InstaClip) | Turns stream recordings into reviewable clips and learns from which moments a creator keeps or rejects. | Public desktop portfolio edition. Browser rebuild in progress. |
 | [**Python Quest Lab**](https://github.com/HeisLazi/python-tutorial-DiddyDungeon) | A terminal-first learning campaign where I practice Python by building small games, with a tutor that asks questions along the way. | Public learning project. |
+
+## Selected coursework and learning
+
+- [**Distributed Systems and Applications (NUST)**](https://github.com/HeisLazi/DSA-project/tree/main/question2-grpc): In a group assignment, I owned the gRPC accommodation-service component. I defined Protocol Buffer messages and worked on the Ballerina client and server for property management, streaming, and bookings.
+- [**Python calculator agent (Boot.dev project)**](https://github.com/HeisLazi/aiagent): I built a command-line agent that calls local Python tools and feeds their results back to the model. The repository shows the tool loop and calculator implementation.
 
 ## Skills, honestly labelled
 
