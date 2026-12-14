@@ -16,7 +16,7 @@ I'm a **product-focused software developer** and Computer Science student based 
 
 My work spans requirements analysis, product and UI design, frontend development, QA, deployment, and delivery management. I create product direction, user flows, interface decisions and acceptance criteria; AI can assist with implementation, while I remain responsible for scope, design quality, verification and final acceptance.
 
-I've also built and deployed multiple working products through **Vercel**, including Lazi OS, StudyBuddy, Kwanyama Quest and CNTKNW, alongside hands-on work with Supabase and Cloudflare.
+I build local-first tools for studying, coding, and making things for the web. You'll find the wider portfolio at [**heislazi.com**](https://heislazi.com).
 
 ```python
 lazarus = {
@@ -42,15 +42,13 @@ lazarus = {
 
 ## Featured work
 
-| Project | What it demonstrates | Status |
-|:---|:---|:---:|
-| [**InstaClip**](https://github.com/HeisLazi/InstaClip) | Local-first desktop product for turning long-form VODs into reviewable short-form clips using transcription, multi-signal detection, editing and a creator-taste feedback loop. Python/FastAPI backend, React frontend, SQLite, ffmpeg and desktop-shell work. | Flagship / active |
-| [**Kwanyama Quest**](https://github.com/HeisLazi/Shilumbu-Quest) | Mobile-first Oshikwanyama learning PWA built around short daily Learn + Review sessions, practical reference tools and lightweight progression. Built with React, TypeScript, Vite and deployed through Vercel. | Near-complete / deployed |
-| **Lazi OS** | Local-first personal operating system that ties together project activity, Obsidian memory, school/work priorities, next actions and AI-assisted planning without turning productivity into extra admin. | Private / deployed |
-| [**AI Skill Video Extractor**](https://github.com/HeisLazi/ai-skill-video-extractor) | Python utility that turns YouTube videos into structured, reviewable evidence for reusable AI-agent skills, with versioned schemas, uncertainty tracking, deduplication, cost controls and offline tests. | Public / working |
-| **LwK Trading Platform** | Local-first crypto research and paper-trading system with FastAPI, PostgreSQL, strategy evaluation, simulated execution, risk controls, research agents and a Next.js dashboard. No live trading. | Private prototype |
+For the wider portfolio, start at [**heislazi.com**](https://heislazi.com).
 
-> Some active repositories remain private while they contain company work, unreleased product code or early-stage experiments. Public case studies and sanitized technical write-ups will be added as they become suitable for release.
+| Project | What it does | Status |
+|:---|:---|:---|
+| [**CNTKNW**](https://github.com/HeisLazi/cntknw) | A local-first PDF study workspace with page-linked notes, highlights, and reading-position resume. | Open source, in active development. [cntknw.com](https://cntknw.com) is the project landing page; the workspace runs from the repo. |
+| [**InstaClip**](https://github.com/HeisLazi/InstaClip) | Turns stream recordings into reviewable clips and learns from which moments a creator keeps or rejects. | Public desktop portfolio edition. Browser rebuild in progress. |
+| [**Python Quest Lab**](https://github.com/HeisLazi/python-tutorial-DiddyDungeon) | A terminal-first learning campaign where I practice Python by building small games, with a tutor that asks questions along the way. | Public learning project. |
 
 ## Skills, honestly labelled
 
@@ -116,13 +114,8 @@ I'm also deliberately moving more implementation and debugging into my own hands
 
 ## Current direction
 
-- Pushing InstaClip forward as the flagship product and strongest commercial-quality project in the portfolio.
-- Finishing and polishing **Kwanyama Quest** as a deployed Oshikwanyama learning product.
-- Continuing to evolve **Lazi OS** as my personal project/memory/workflow control layer.
-- Keeping StudyBuddy focused while applying what I learn from building and deploying real applications.
-- Deepening Python, JavaScript/TypeScript, React and software fundamentals by writing and debugging more of the implementation myself.
-- **Deferring CNTKNW for now** so I can return to it later with stronger fundamentals and take more direct ownership of a genuinely difficult codebase.
-- Preparing LwK for a safe public paper-trading case study.
+- Building CNTKNW and reworking InstaClip's browser workflow.
+- Deepening Python, TypeScript, React, and backend fundamentals by writing and debugging more of the implementation myself.
 - Completing a Bachelor of Computer Science in Software Development at NUST, expected 2027.
 
 ---
