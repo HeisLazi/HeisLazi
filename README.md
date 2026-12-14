@@ -55,7 +55,7 @@ For the wider portfolio, start at [**heislazi.com**](https://heislazi.com).
 - [**Distributed Systems and Applications (NUST)**](https://github.com/HeisLazi/DSA-project/tree/main/question2-grpc): In a group assignment, I owned the gRPC accommodation-service component. I defined Protocol Buffer messages and worked on the Ballerina client and server for property management, streaming, and bookings.
 - [**Python calculator agent (Boot.dev project)**](https://github.com/HeisLazi/aiagent): I built a command-line agent that calls local Python tools and feeds their results back to the model. The repository shows the tool loop and calculator implementation.
 
-Completed Boot.dev coursework: [Learn Python for Beginners](https://www.boot.dev/courses/learn-python-beginners), [Learn Object Oriented Programming in Python](https://www.boot.dev/courses/learn-object-oriented-programming-python), and [Build an AI Agent in Python](https://www.boot.dev/courses/build-ai-agent-python).
+Completed Boot.dev coursework: [Learn Python for Beginners (Introduction to Python certificate)](https://www.boot.dev/certificates/ca245875-598d-4304-b5a1-beb068d6a90b), [Learn Object Oriented Programming in Python](https://www.boot.dev/certificates/b2e1eb7d-c607-45e2-bf59-0870bfaf1617), and [Build an AI Agent in Python](https://www.boot.dev/certificates/e0a8561f-45bd-44c9-86c0-392a2552d558).
 
 ## Skills, honestly labelled
 
